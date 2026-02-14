@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Example</title>
+</head>
+<body>
+
+    <h1>Welcome to JavaScript</h1>
+
+    <!-- Date and Time Button -->
+    <button type="button" 
+        onclick="document.getElementById('datetime').innerHTML = Date()">
+        Click me to display date and time
+    </button>
+
+    <p id="datetime"></p>
+
+    <!-- Light Bulb Image -->
+    <img id="myimage" 
+         src="https://www.w3schools.com/js/pic_bulboff.gif" 
+         width="100">
+
+    <br><br>
+
+    <!-- Turn ON Button -->
+    <button onclick="document.getElementById('myimage').src='https://www.w3schools.com/js/pic_bulbon.gif'">
+        Turn ON the light
+    </button>
+
+    <!-- Turn OFF Button -->
+    <button onclick="document.getElementById('myimage').src='https://www.w3schools.com/js/pic_bulboff.gif'">
+        Turn OFF the light
+    </button>
+
+</body>
+</html>

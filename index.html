@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Store</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background: #222;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.product-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+button {
+    padding: 8px 15px;
+    background: crimson;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background: #f2f2f2;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <section class="hero">
+    <h2> welcome to my Website</h2>
+    <p>yourone-stop place forgrate services.</p>
+    <button>learn</button>
+  </section>
+
+  <nav class="navbar">
+    <div class="logo"> Amazon</div>
+    <input type="search" placeholder="search product">
+  </nav>
+    <h1>My Website</h1>
+    <nav>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#cart">Cart</a>
+
+    </nav>
+</header>
+
+
+<!-- PRODUCTS -->
+<section class="section" id="products">
+<h2>Our Products</h2>
+
+<div class="product-container">
+
+<!-- 1 -->
+<div class="product-card">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRjGOjPL4DpqSFkDp7wh9RbN_YjSHyr5fuEgW2ZZLgIPt4QoQ3Jxt56lZ9ECMmnAThCSLXj19omfYQV_E5zsOHbfpdsoyOlpvlrw91I-roq5Ey6rB3l_UoD4bs" alt="Headphones">
+<h3>Headphones</h3>
+<p>₹1999</p>
+<button>Add to Cart</button>
+</div>
+
+<!-- 2 -->
+<div class="product-card">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRbXDeD8UBY_iOjL3qK3TFFH1TDg_rH0lUSx24AQ7-nhcKnZylnw5TKOWXKYJ8I_Ak3dJwXAKPKMYyxQiRFUd3BCehxCilrEhzPUhvgI6jyvI8NlxQIzlb_8w" alt="Backpack">
+<h3>Backpack</h3>
+<p>₹1299</p>
+<button>Add to Cart</button>
+</div>
+
+<!-- 3 -->
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=500" alt="Coffee Cup">
+<h3>Coffee Cup</h3>
+<p>₹1000</p>
+<button>Add to Cart</button>
+</div>
+
+<!-- 4 -->
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1625708458528-802ec79b1ed8?w=500" alt="Bottle">
+<h3>Bottle</h3>
+<p>₹1299</p>
+<button>Add to Cart</button>
+</div>
+
+<!-- 5 -->
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1519219788971-8d9797e0928e?w=500" alt="Table">
+<h3>Table</h3>
+<p>₹1290</p>
+<button>Add to Cart</button>
+</div>
+
+<!-- 6 -->
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1513185041617-8ab03f83d6c5?w=500" alt="Book">
+<h3>Book</h3>
+<p>₹1290</p>
+<button>Add to Cart</button>
+</div>
+
+<!-- 7 -->
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=500" alt="Music">
+<h3>Music</h3>
+<p>₹1290</p>
+<button>Add to Cart</button>
+</div>
+
+<!-- 8 -->
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1471899236350-e3016bf1e69e?w=500" alt="Flower">
+<h3>Flower</h3>
+<p>₹129</p>
+<button>Add to Cart</button>
+</div>
+
+<!-- 9 -->
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500" alt="Car">
+<h3>Car</h3>
+<p>₹129</p>
+<button>Add to Cart</button>
+</div>
+
+<!-- 10 -->
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500" alt="Computer">
+<h3>Computer</h3>
+<p>₹129</p>
+<button>Add to Cart</button>
+</div>
+
+<!-- 11 -->
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500" alt="Shoes">
+<h3>Shoes</h3>
+<p>₹129</p>
+<button>Add to Cart</button>
+</div>
+
+<!-- 12 -->
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1620774760711-caa4c94d683a?w=500" alt="Kids Dress">
+<h3>Kids Dress</h3>
+<p>₹129</p>
+<button>Add to Cart</button>
+</div>
+
+<!-- 13 -->
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1578319439584-104c94d37305?w=500" alt="Earphone">
+<h3>Earphone</h3>
+<p>₹129</p>
+<button>Add to Cart</button>
+</div>
+
+<!-- 14 -->
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1605773527852-c546a8584ea3?w=500" alt="Mouse">
+<h3>Mouse</h3>
+<p>₹129</p>
+<button>Add to Cart</button>
+</div>
+
+<!-- 15 -->
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1585336261022-680e295ce3fe?w=500" alt="Pen">
+<h3>Pen</h3>
+<p>₹129</p>
+<button>Add to Cart</button>
+</div>
+
+<!-- 16 -->
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500" alt="Makeup Kit">
+<h3>Makeup Kit</h3>
+<p>₹129</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+<h2>About Us</h2>
+<p>We provide quality service and customer satisfaction.</p>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+<h2>Contact Us</h2>
+<input type="text" placeholder="Your Name"><br><br>
+<input type="email" placeholder="Your Email"><br><br>
+<textarea rows="5" placeholder="Your Message"></textarea><br><br>
+<button>Send Message</button>
+</section>
+
+
+  <!DOCTYPE html>
+<html>
+<head>
+  <!-- cart -->
+  <section class="section"id="cart">
+    <h2>Cart</h2>
+  </section>
+    <title>Cart</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        img {
+            width: 60px;
+            height: 60px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Your Cart</h2>
+
+<table>
+
+    <!-- Header Row -->
+    <tr>
+        <th>Product Name</th>
+        <th>Image</th>
+        <th>Price</th>
+        <th>Quantity</th>
+        <th>Action</th>
+    </tr>
+
+    <!-- Row 1 -->
+    <tr>
+        <td>Bottle</td>
+        <td><img src="https://images.unsplash.com/photo-1625708458528-802ec79b1ed8?w=500" alt="Bottle"></td>
+        <td>₹1999</td>
+        <td>1</td>
+        <td><button>Remove</button></td>
+    </tr>
+
+    <!-- Row 2 -->
+    <tr>
+        <td>Mouse</td>
+        <td><img src="https://images.unsplash.com/photo-1605773527852-c546a8584ea3?w=500" alt="Mouse"></td>
+        <td>₹1000</td>
+        <td>1</td>
+        <td><button>Remove</button></td>
+    </tr>
+
+    <!-- Row 3 -->
+    <tr>
+        <td>Table</td>
+        <td><img src="https://images.unsplash.com/photo-1519219788971-8d9797e0928e?w=500" alt="Table"></td>
+        <td>₹1000</td>
+        <td>1</td>
+        <td><button>Remove</button></td>
+    </tr>
+
+    <!-- Row 4 -->
+    <tr>
+        <td>Computer</td>
+        <td><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500" alt="Computer"></td>
+        <td>₹2999</td>
+        <td>1</td>
+        <td><button>Remove</button></td>
+    </tr>
+
+</table>
+
+<h3>Total: ₹6998</h3>
+
+</body>
+</html>
+
+
+
+
